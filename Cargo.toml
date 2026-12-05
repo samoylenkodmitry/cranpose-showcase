@@ -1,6 +1,6 @@
 [package]
 name = "cranpose-showcase"
-version = "0.1.33"
+version = "0.1.34"
 edition = "2021"
 description = "A cross-platform showcase of the Cranpose UI framework"
 license = "Apache-2.0"
@@ -93,15 +93,15 @@ watch = []
 robot-preview = ["desktop", "renderer-wgpu", "logging", "cranpose/robot", "dep:image"]
 
 [dependencies]
-coroflow = "0.22.4"
-cranpose = "0.22.4"
-cranpose-core = "0.22.4"
-cranpose-animation = "0.22.4"
-cranpose-coroflow = "0.22.4"
-cranpose-foundation = "0.22.4"
-cranpose-navigation = "0.22.4"
-cranpose-ui = "0.22.4"
-cranpose-ui-graphics = "0.22.4"
+coroflow = "0.32.0"
+cranpose = "0.32.0"
+cranpose-core = "0.32.0"
+cranpose-animation = "0.32.0"
+cranpose-coroflow = "0.32.0"
+cranpose-foundation = "0.32.0"
+cranpose-navigation = "0.32.0"
+cranpose-ui = "0.32.0"
+cranpose-ui-graphics = "0.32.0"
 log = "0.4"
 wasm-bindgen = { version = "0.2", optional = true }
 wasm-logger = { version = "0.2", optional = true }
@@ -151,4 +151,4 @@ opt-level = "z"
 lto = "fat"
 
 [dev-dependencies]
-cranpose-testing = "0.22.4"
+cranpose-testing = "0.32.0"

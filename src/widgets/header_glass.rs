@@ -2,7 +2,7 @@
 
 use cranpose::liquid::prelude::*;
 use cranpose::prelude::*;
-use cranpose_ui_graphics::GradientBlurDirection;
+use cranpose_ui_graphics::{GradientBlurDirection, GradientBlurProfile};
 
 const TAPER_HEIGHT: f32 = 88.0;
 const TAPER_START_BLUR: f32 = 18.0;
@@ -26,6 +26,7 @@ pub fn HeaderBlurGradient() {
                 Dp(TAPER_START_BLUR),
                 Dp(TAPER_END_BLUR),
                 GradientBlurDirection::TopToBottom,
+                GradientBlurProfile::GAUSSIAN,
             )
             .draw_behind(move |scope| {
                 scope.draw_rect(Brush::vertical_gradient(
