@@ -41,7 +41,11 @@ impl AmbientMotion {
 }
 
 fn repeating(spec: AnimationSpec) -> InfiniteRepeatableSpec<f32> {
-    infiniteRepeatable(spec, RepeatMode::Restart, StartOffset::default())
+    infiniteRepeatable(
+        spec,
+        cranpose_animation::RepeatMode::Restart,
+        StartOffset::default(),
+    )
 }
 
 #[composable]
@@ -52,7 +56,7 @@ pub(crate) fn rememberAmbientMotion(showing_detail: bool) -> AmbientMotion {
         1.0,
         infiniteRepeatable(
             AnimationSpec::stepped(SHEEN_CYCLE_MS, SHEEN_STEPS),
-            RepeatMode::Reverse,
+            cranpose_animation::RepeatMode::Reverse,
             StartOffset::default(),
         ),
         "sheen",

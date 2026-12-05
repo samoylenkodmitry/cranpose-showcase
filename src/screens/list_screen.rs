@@ -283,7 +283,7 @@ fn EmptySavedState() {
         1.0,
         infiniteRepeatable(
             AnimationSpec::tween(1800, Easing::EaseInOut),
-            RepeatMode::Reverse,
+            cranpose_animation::RepeatMode::Reverse,
             StartOffset::default(),
         ),
         "bob",
