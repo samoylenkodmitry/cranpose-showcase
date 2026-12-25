@@ -9,7 +9,7 @@ runs:
     - name: Install cranpose-build
       shell: bash
       run: |
-        base=https://github.com/samoylenkodmitry/cranpose-build/releases/download/v0.3.0
+        base=https://github.com/samoylenkodmitry/cranpose-build/releases/download/v0.5.0
         curl -fsSLO "$base/cranpose-build-x86_64-unknown-linux-gnu.zip"
         curl -fsSLO "$base/cranpose-build-x86_64-unknown-linux-gnu.zip.sha256"
         sha256sum -c cranpose-build-x86_64-unknown-linux-gnu.zip.sha256
