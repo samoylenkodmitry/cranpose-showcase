@@ -58,7 +58,8 @@ default), `armeabi-v7a` for most Wear OS watches. Install an APK with
 The desktop app needs Rust and a C toolchain.
 
 1. Install the C toolchain. On macOS run `xcode-select --install`. On Ubuntu
-   or Debian run `sudo apt install build-essential`. On Windows x64 install
+   or Debian run `sudo apt install build-essential spirv-tools`; a release build
+   optimizes its shaders with the second package. On Windows x64 install
    **Visual Studio Build Tools** with **Desktop development with C++** and the
    ATL component. [Windows build tools](#windows-build-tools) lists the
    components and the commands.
