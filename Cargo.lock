@@ -29,9 +29,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_atspi_common"
-version = "0.21.1"
+version = "0.21.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "24f5baf62e34a4a6c30e3d697e4782f821a7337049c44c3b40576a27dfbb580d"
+checksum = "49d8189d4f4ea662799d2ecfc5274643d6c00ae0537f3b117e59cb71674ebb0a"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
@@ -43,9 +43,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_consumer"
-version = "0.39.2"
+version = "0.39.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f3da8f27636015191b2264ee1df681503170a632cafd832fdc1edfdd4e3a2fd3"
+checksum = "d3c24cf7f7bebc256ccf27aa3a1e41a3bac8c3ceb8f6a6a61ec987f9f0fca43d"
 dependencies = [
  "accesskit",
  "hashbrown 0.17.1",
@@ -53,9 +53,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_macos"
-version = "0.27.2"
+version = "0.27.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "123828ceeec755b05255e3976cb0852993202de98a0626c97dd8d34246991f84"
+checksum = "1b39619ee890fc2143aea1eb3463c27a7bbf345c8d26d3e95ccb7493f1fa70e8"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
@@ -67,9 +67,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_unix"
-version = "0.24.1"
+version = "0.24.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "30d5192871228c54f1b0fb4a85cef000e11a3804f25d2165f14afa0daa67f3f6"
+checksum = "f3306042385f495780540ed0689c8caf3b976b13a6caccda93be9b745417060e"
 dependencies = [
  "accesskit",
  "accesskit_atspi_common",
@@ -85,9 +85,9 @@ dependencies = [
 
 [[package]]
 name = "accesskit_windows"
-version = "0.35.2"
+version = "0.35.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "498668b90da9995302a0055aaecad4756932333da2ddef6baee1c00844c430fc"
+checksum = "2cf48dbd04039df6029473f97881c7302010896ff48fa1d967422f312f44a12c"
 dependencies = [
  "accesskit",
  "accesskit_consumer",
@@ -266,9 +266,9 @@ checksum = "76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb"
 
 [[package]]
 name = "arrayvec"
-version = "0.7.8"
+version = "0.7.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
+checksum = "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d"
 
 [[package]]
 name = "as-raw-xcb-connection"
@@ -467,9 +467,9 @@ checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
 name = "aws-lc-rs"
-version = "1.18.2"
+version = "1.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "faac5829c2b74c28f830747e7818ccfb684261b5f48a1118b1e2a13d36dfab13"
+checksum = "2dbbdc8722ddc7f6da71858a981715a41419aec33c97fee383567cece1b67ba8"
 dependencies = [
  "aws-lc-sys",
  "zeroize",
@@ -477,14 +477,13 @@ dependencies = [
 
 [[package]]
 name = "aws-lc-sys"
-version = "0.46.0"
+version = "0.48.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f1622d8446a2d4b2ce0c7eefc73dd43a99779028d5ee5c2dd8073a658ba8a2bc"
+checksum = "82ec955e13eec806cd038e664fd67b891ed5df90d973b525ce6b61464f0e2563"
 dependencies = [
  "cc",
  "cmake",
  "dunce",
- "fs_extra",
  "pkg-config",
 ]
 
@@ -496,18 +495,18 @@ checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 
 [[package]]
 name = "bit-set"
-version = "0.10.0"
+version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09ec2f926cc3060f09db9ebc5b52823d85268d24bb917e472c0c4bea35780a7d"
+checksum = "56d87354e4229f54a44f7bf2435906a4656dba36026ab6eaca629a2c436a691c"
 dependencies = [
  "bit-vec",
 ]
 
 [[package]]
 name = "bit-vec"
-version = "0.9.1"
+version = "0.10.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b71798fca2c1fe1086445a7258a4bc81e6e49dcd24c8d0dd9a1e57395b603f51"
+checksum = "72503af1e72be411d74ca45cd6b309878fcb35354e252fc2a3a8bda3a97082a0"
 
 [[package]]
 name = "bitflags"
@@ -634,6 +633,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "castaway"
+version = "0.2.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dec551ab6e7578819132c713a93c022a05d60159dc86e7a7050223577484c55a"
+dependencies = [
+ "rustversion",
+]
+
+[[package]]
 name = "cc"
 version = "1.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -704,13 +712,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570"
 
 [[package]]
-name = "combine"
-version = "4.6.8"
+name = "compact_str"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cfc320937d09e6de266b31b9afb480f197d7a861be86be7cb2ea7e5d1bfffc5e"
+checksum = "79fcda08c33bb58b97008b2cdada6622500e949e060f5913361763121abd2416"
 dependencies = [
- "bytes",
- "memchr",
+ "castaway",
+ "cfg-if",
+ "itoa",
+ "static_assertions",
+ "zmij",
 ]
 
 [[package]]
@@ -770,9 +781,9 @@ dependencies = [
 
 [[package]]
 name = "coroflow"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ae4ec9c9cabe42d20450dedb839f4e52041f43ec7a2d44d24e96f9fffdecb546"
+checksum = "e23f68c910cc36771145af43df1f9cc1b9e29873f5582acc26422f40ff7e56dc"
 dependencies = [
  "futures-core",
  "log",
@@ -796,7 +807,7 @@ dependencies = [
  "jni",
  "js-sys",
  "libc",
- "mach2",
+ "mach2 0.6.0",
  "ndk",
  "ndk-context",
  "num-derive",
@@ -824,9 +835,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "878cba8eb8d1a80ba9d4b9246de40800877bfb0d778ca0526124a6dc60c73291"
+checksum = "0f083ff824a1b76427381390371cb10dddc1ee1f9f74773e4f3efea0a448c569"
 dependencies = [
  "accesskit",
  "accesskit_macos",
@@ -861,7 +872,7 @@ dependencies = [
  "js-sys",
  "libc",
  "log",
- "mach2",
+ "mach2 0.8.1",
  "ndk",
  "ndk-context",
  "ndk-sys",
@@ -870,6 +881,7 @@ dependencies = [
  "objc2-av-foundation",
  "objc2-avf-audio",
  "objc2-core-foundation",
+ "objc2-core-graphics",
  "objc2-core-media",
  "objc2-core-video",
  "objc2-foundation 0.3.2",
@@ -889,7 +901,7 @@ dependencies = [
  "web-sys",
  "web-time",
  "windows",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
  "winit",
  "x11rb 0.14.0",
  "zbus",
@@ -897,9 +909,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-animation"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d4ef1df01e532890033dc9f2fb8d3f83ef1f8aa1b481aed629676f94d37fbec7"
+checksum = "2edba608b117eb502975c32c64a13cb9220db25e81478c7344fa6bc2ee008836"
 dependencies = [
  "cranpose-core",
  "cranpose-ui-graphics",
@@ -907,9 +919,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-app-shell"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cab9beb0096ff944335df081b5f9f2b94dc282f88c5c76f79c7b8cf480442764"
+checksum = "c62fca7fcd3fa588355d54dcc6718a947db37aa7a2a54ed8dfa877fff81e0798"
 dependencies = [
  "arboard",
  "cranpose-core",
@@ -925,9 +937,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-audio"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7b63bba43fefe99c393177ce1ed95a601b234363be4a20b78bdd5e960d444655"
+checksum = "55761ec6a5b2525343969b8257963200aaedc2ed1d139d61007d8f8e9079d1d8"
 dependencies = [
  "cpal",
  "cranpose-services",
@@ -938,18 +950,18 @@ dependencies = [
 
 [[package]]
 name = "cranpose-capabilities"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d1c03049c548f5bf69540c39d12b91b9a7404f0988c646e7e6c7064a6d099412"
+checksum = "3901c017d337ed8d3726ac7bd30fc32364d4894044c2acb40bbb87782d085395"
 dependencies = [
  "fluent-syntax",
 ]
 
 [[package]]
 name = "cranpose-core"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4bade6c1e30cf8dfcb0d8fa4033ddfb162ce4ada361b389e8428d7c198795dc0"
+checksum = "d133438ac4dd3654b40ffcfde45f310ca8da560ad6261945a9250f4c04fa1e56"
 dependencies = [
  "dispatch2",
  "event-listener",
@@ -969,9 +981,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-coroflow"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1831c41c16d07ef8121a59833f4dd2abad819da80929f210791d03f754063e29"
+checksum = "456370c8856f1f0cafb82270d9860f6070661332152f9f4830d804d657d5e57c"
 dependencies = [
  "coroflow",
  "cranpose-core",
@@ -982,9 +994,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-foundation"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c067a9814c5f1e7c5741d9bd338280ae349d297855154be34a25a04eba095fa1"
+checksum = "dd91fcfb298d18d40c1c734976c870bbcba660fa7c7d26ac8c31f7b1baf6ee6e"
 dependencies = [
  "cranpose-core",
  "cranpose-macros",
@@ -998,24 +1010,24 @@ dependencies = [
 
 [[package]]
 name = "cranpose-gl-templates"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ebc01a5406f789d71d6383421e27a77099de65148628cfe1dc45cccc4887a33a"
+checksum = "7bd2341827efc535be360874bbf5756378ddba7868163fda84bcf1c5c847f85a"
 dependencies = [
+ "cranpose-naga",
  "cranpose-shader-passes",
- "cranpose-ui-graphics",
- "naga",
 ]
 
 [[package]]
 name = "cranpose-liquid"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc7c29321833e055e0f9f6cfa827565463f3beea2b5cf37ac31bd6fb92514a02"
+checksum = "3012200f37d5e8592e183d90484a5a9b29241dc722a0574cff2852ce82ce4131"
 dependencies = [
  "cranpose-animation",
  "cranpose-core",
  "cranpose-foundation",
+ "cranpose-gl-templates",
  "cranpose-macros",
  "cranpose-services",
  "cranpose-ui",
@@ -1026,9 +1038,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-macros"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4d119dd6420b2d7fd695c55592bfe0c943e8e6487c05960cca14e52634b1db9"
+checksum = "c512f8057a5a78491918ff34e9a450f7916d5b1eea822c8475078ed6d2cb3c3a"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -1038,9 +1050,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-media"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fb505e0df12daac566d21e4aad28bb7207acb505e6c2d8b1648f5c44a5f9873f"
+checksum = "8ad3c2231596e694156651e2b4b4e67b5040c28301a8e9fc30657fa26bcc71d4"
 dependencies = [
  "cranpose-audio",
  "cranpose-services",
@@ -1051,10 +1063,37 @@ dependencies = [
 ]
 
 [[package]]
-name = "cranpose-navigation"
-version = "0.32.0"
+name = "cranpose-naga"
+version = "31.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0f2b7956a5781fdadbaab241f9a449b83d03868a6320141d36f9ef752b989f05"
+checksum = "8fd3429912af435d9d84fd7b56953cfb425727750a53ae60af058ce555739f83"
+dependencies = [
+ "arrayvec",
+ "bit-set",
+ "bitflags 2.13.2",
+ "cfg-if",
+ "cfg_aliases",
+ "codespan-reporting",
+ "half",
+ "hashbrown 0.17.1",
+ "indexmap",
+ "libm",
+ "log",
+ "macro_rules_attribute",
+ "naga-types",
+ "num-traits",
+ "once_cell",
+ "rustc-hash 1.1.0",
+ "spirv",
+ "thiserror 2.0.21",
+ "unicode-ident",
+]
+
+[[package]]
+name = "cranpose-navigation"
+version = "0.33.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cdf6c4e7f7300dae932e90a8273d6f1679beacf8c51c36e3115b0ea43af40ec4"
 dependencies = [
  "cranpose-animation",
  "cranpose-core",
@@ -1065,18 +1104,18 @@ dependencies = [
 
 [[package]]
 name = "cranpose-platform-android"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4bb58f3e11add0d18c4b6cc97b1dfea1d585c726a09ab2338fc5ca17367afb23"
+checksum = "416233198161c18a0f50709467a4c0adde477c5b683d429986d4cc0f25e4d4bb"
 dependencies = [
  "cranpose-ui-graphics",
 ]
 
 [[package]]
 name = "cranpose-platform-desktop-winit"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7f9276d87f3004929ece69468a22cbb60244e51e907e275a4db965aa9fb9a04f"
+checksum = "4a62912bb32c0d7c8190867b8db5feb62ceb81789d158fa7186d5d13e54bde46"
 dependencies = [
  "cranpose-foundation",
  "cranpose-ui-graphics",
@@ -1085,9 +1124,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-platform-web"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "98cec1f6e64fca033a6569eb2c74c56088896ef43e4cc0c7d0b60848f8359193"
+checksum = "62f9850a26e77eae887b7d3d0908e7191b0eaa570cb6fc4b52ca55c4b99b910d"
 dependencies = [
  "cranpose-foundation",
  "cranpose-ui-graphics",
@@ -1095,9 +1134,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-render-common"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2dcef72c7e185bbb18508e5f8ed81abdd044ae7a8291ade8abf49ef52b3ec784"
+checksum = "f73d328e6cb18f665bdb4e3eb779ba4c26133d3c0d0dd40f949e77c46b79f618"
 dependencies = [
  "ab_glyph_rasterizer",
  "bytemuck",
@@ -1109,13 +1148,14 @@ dependencies = [
  "cranpose-ui-graphics",
  "smallvec",
  "thiserror 2.0.21",
+ "web-time",
 ]
 
 [[package]]
 name = "cranpose-render-pixels"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "32e5ffc9607eed9c03fc00d2565ffae5bf24be177ec40dc42a19833e7e5091c2"
+checksum = "4d6f911261c7dc1dbb5bc60823ab3058be0828730f09e5453ac50e4b1a55641d"
 dependencies = [
  "bytemuck",
  "cranpose-core",
@@ -1128,13 +1168,14 @@ dependencies = [
 
 [[package]]
 name = "cranpose-render-wgpu"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b2a29f4a9ccf931f76a6f73ffb4efc0f8d779c00641f37d867cb2f300de6a1f0"
+checksum = "a79f610afeeb189fc834519be7f5d51e43595c96cff77810c0f8ad17d65a4132"
 dependencies = [
  "bytemuck",
  "cranpose-core",
  "cranpose-gl-templates",
+ "cranpose-naga",
  "cranpose-render-common",
  "cranpose-shader-passes",
  "cranpose-shader-precompile",
@@ -1143,19 +1184,19 @@ dependencies = [
  "cranpose-ui-graphics",
  "cranpose-wgpu",
  "log",
- "naga",
  "objc2 0.6.5",
  "rustix",
  "smallvec",
  "thiserror 2.0.21",
+ "web-sys",
  "web-time",
 ]
 
 [[package]]
 name = "cranpose-runtime-std"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "743bd391ec34f530baf54c794fcc4a0418bc5b7d8b936aa4e967a5af48ea641a"
+checksum = "9a39b229ffd22529a01c747a432e37340a94ed553093ac342ccf287f3d5ce94b"
 dependencies = [
  "cranpose-core",
  "web-time",
@@ -1163,10 +1204,11 @@ dependencies = [
 
 [[package]]
 name = "cranpose-services"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "daeddc6578b3b287fdfaee2cde523bb75d3b593b0ffa7504bdb94cab1d2be3b0"
+checksum = "de8214a4f9d0866e088cfe067b023caa1d5546332f9d8d602574b56dfbddd1fb"
 dependencies = [
+ "aws-lc-rs",
  "cranpose-core",
  "cranpose-macros",
  "cranpose-ui-graphics",
@@ -1193,6 +1235,7 @@ dependencies = [
  "socket2",
  "tempfile",
  "thiserror 2.0.21",
+ "tower-layer",
  "url",
  "wasm-bindgen",
  "wasm-bindgen-futures",
@@ -1205,27 +1248,30 @@ dependencies = [
 
 [[package]]
 name = "cranpose-shader-passes"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f5d16e1fd59bb67d6bb01d54694d0b10855919c1f54709445214858b15ab6807"
+checksum = "13fff64bba86982ccc2429524e6c0afd66765508378cdf2fdc5bbbed942ebafa"
 dependencies = [
- "naga",
+ "cranpose-naga",
 ]
 
 [[package]]
 name = "cranpose-shader-precompile"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23392445fab244c112ff546d4b16d79651ce73b98c9f93e16a0a9954db52a459"
+checksum = "eabfebc5b7498fffc2e1e2cf1080dd3134b6ba05eb246f7928f329bef46cb04a"
 dependencies = [
+ "cranpose-gl-templates",
+ "cranpose-naga",
  "cranpose-shader-passes",
  "cranpose-ui-graphics",
- "naga",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
 name = "cranpose-showcase"
-version = "0.1.34"
+version = "0.1.35"
 dependencies = [
  "console_error_panic_hook",
  "coroflow",
@@ -1251,9 +1297,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-testing"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cafeadd9596ca09fe7f2bb4242b1dd5920acdafeac9c025f6ec45e41bfaa9692"
+checksum = "db1ccb91f8b38f3ce3c6d8a0e1b3298590aae669f44efe995ab0482cf8d6a454"
 dependencies = [
  "cranpose",
  "cranpose-app-shell",
@@ -1265,17 +1311,20 @@ dependencies = [
 
 [[package]]
 name = "cranpose-text"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8fe2dae8c1eff493f7ed295128ab10ddf2e8818fec6e372a91e436ed8bfb3e76"
+checksum = "3b4f6b1c8336c493ac3e6a79d025f8a9d2a35496db83df7a64a054522526923c"
 dependencies = [
  "ab_glyph_rasterizer",
+ "compact_str",
  "cranpose-ui-graphics",
  "foldhash",
  "harfrust",
+ "icu_locale_core",
  "icu_properties",
  "icu_segmenter",
  "read-fonts",
+ "skrifa",
  "smallvec",
  "thiserror 2.0.21",
  "unicode-bidi",
@@ -1297,9 +1346,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-ui"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9b649ed8a52cc37460269736e773a9dc86427251068ad3797550a0a3db78916a"
+checksum = "a6a3b526ef415912e0c589d95864a8389b7c83b7edcce9652e6b52cd1ca46e5a"
 dependencies = [
  "cranpose-animation",
  "cranpose-core",
@@ -1319,12 +1368,15 @@ dependencies = [
 
 [[package]]
 name = "cranpose-ui-graphics"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72f66537f36aa6729da9fcab11315a6db8947f88c125aca747523e798d7d32d9"
+checksum = "1b131ad95f37f636d8567fa568a916b7d1f73a60e3441cc5b37131bfc0289de6"
 dependencies = [
  "arrayvec",
  "bytemuck",
+ "cranpose-gl-templates",
+ "cranpose-shader-passes",
+ "cranpose-wgpu",
  "cursor-icon",
  "foldhash",
  "portable-atomic",
@@ -1333,9 +1385,9 @@ dependencies = [
 
 [[package]]
 name = "cranpose-ui-layout"
-version = "0.32.0"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dee0785efb5ed4e85f0eb9f8f922fa0bbacece6ffb6e6e04b5826cea872dc706"
+checksum = "105a195ca0d947710d52b6ca44e3e5273864ca662cca8b6dffce21c05932e5db"
 dependencies = [
  "cranpose-core",
  "cranpose-ui-graphics",
@@ -1343,24 +1395,23 @@ dependencies = [
 
 [[package]]
 name = "cranpose-wgpu"
-version = "30.0.38"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab9bcc5a6fff2c87db43e749c5eb138066cf6026932893476edafa6f74581e5b"
+checksum = "9fb24d87900ab5a4637b96d912616a0b8217b85567b010ce33de1d34abecaa18"
 dependencies = [
  "arrayvec",
  "bitflags 2.13.2",
  "bytemuck",
  "cfg-if",
  "cfg_aliases",
+ "concurrent-queue",
+ "cranpose-naga",
  "cranpose-wgpu-core",
  "cranpose-wgpu-hal",
  "document-features",
  "hashbrown 0.17.1",
  "js-sys",
  "log",
- "naga",
- "parking_lot",
- "portable-atomic",
  "profiling",
  "raw-window-handle",
  "smallvec",
@@ -1368,14 +1419,15 @@ dependencies = [
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
+ "wgpu-sync",
  "wgpu-types",
 ]
 
 [[package]]
 name = "cranpose-wgpu-core"
-version = "30.0.34"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "141978aeb532bf8d3b4516c37addf210bd69bfd66daaa64766ae7406eaca175e"
+checksum = "ae0d5ccf9c48ead727362ea2f04acacf64005cc25b85a1a141acf59f08521233"
 dependencies = [
  "arrayvec",
  "bit-set",
@@ -1383,70 +1435,81 @@ dependencies = [
  "bitflags 2.13.2",
  "bytemuck",
  "cfg_aliases",
+ "cranpose-naga",
  "cranpose-wgpu-core-deps-apple",
  "cranpose-wgpu-core-deps-emscripten",
+ "cranpose-wgpu-core-deps-linux-android-bsd",
  "cranpose-wgpu-core-deps-wasm",
- "cranpose-wgpu-core-deps-windows-linux-android",
+ "cranpose-wgpu-core-deps-windows",
  "cranpose-wgpu-hal",
+ "cranpose-wgpu-naga-bridge",
  "document-features",
  "hashbrown 0.17.1",
  "indexmap",
  "log",
- "naga",
+ "macro_rules_attribute",
  "naga-types",
- "once_cell",
- "parking_lot",
- "portable-atomic",
+ "num-traits",
  "profiling",
  "raw-window-handle",
  "rustc-hash 1.1.0",
+ "scopeguard",
  "smallvec",
  "thiserror 2.0.21",
- "wgpu-naga-bridge",
+ "wgpu-sync",
  "wgpu-types",
 ]
 
 [[package]]
 name = "cranpose-wgpu-core-deps-apple"
-version = "30.0.1"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5a58cb7c2fa53e798bade1c48f4bd38c4ec436d6f61dd02e20d2ffd406953e4a"
+checksum = "50a109b0642cfa06141ac0b734ed1cd9a8886d3122711185d0c3a4f406ddbefe"
 dependencies = [
  "cranpose-wgpu-hal",
 ]
 
 [[package]]
 name = "cranpose-wgpu-core-deps-emscripten"
-version = "30.0.1"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49501993be40aa9d8aa6f85d57f2247503949e733c4b8ef9d0fe12de99b75a08"
+checksum = "e27da2093ee0e3e262d6e9c02c4c3682255ae114b188fcb57eca2baa65aa1344"
+dependencies = [
+ "cranpose-wgpu-hal",
+]
+
+[[package]]
+name = "cranpose-wgpu-core-deps-linux-android-bsd"
+version = "31.0.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "62afd80e17f77d75d3f78a513cf9b5ab62fe7806aa37997b78798081c86c25ef"
 dependencies = [
  "cranpose-wgpu-hal",
 ]
 
 [[package]]
 name = "cranpose-wgpu-core-deps-wasm"
-version = "30.0.1"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "532a9056fc49b713c036c7b1feba3ebcc3ae50b60c6918ea3cf2dd32e446f6ad"
+checksum = "1d967fd43aeef2b54e5653ac690d60b68874ff6251a55efee4f22065795f7236"
 dependencies = [
  "cranpose-wgpu-hal",
 ]
 
 [[package]]
-name = "cranpose-wgpu-core-deps-windows-linux-android"
-version = "30.0.1"
+name = "cranpose-wgpu-core-deps-windows"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e503ace5629652efa19babf0e8ad7f92bf9137d4069dfb445f3faf6f144ebf06"
+checksum = "d40b689c5912facedc9e8185403eeab32aa9f4450be7c34e574b3d98168e2943"
 dependencies = [
  "cranpose-wgpu-hal",
 ]
 
 [[package]]
 name = "cranpose-wgpu-hal"
-version = "30.0.30"
+version = "31.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dfbdb2d83cbc5b7237205630c65f2f4788590753188778f71dd60441263b9295"
+checksum = "fbacd5d857a15d0acc1980f8067ac1152f0d6cb4fcc01596eede872e9e4905fe"
 dependencies = [
  "android_system_properties",
  "arrayvec",
@@ -1457,6 +1520,8 @@ dependencies = [
  "bytemuck",
  "cfg-if",
  "cfg_aliases",
+ "cranpose-naga",
+ "cranpose-wgpu-naga-bridge",
  "glow",
  "glutin_wgl_sys",
  "gpu-allocator",
@@ -1467,7 +1532,6 @@ dependencies = [
  "libloading",
  "log",
  "mach-dxcompiler-rs",
- "naga",
  "naga-types",
  "ndk-sys",
  "objc2 0.6.5",
@@ -1477,27 +1541,35 @@ dependencies = [
  "objc2-io-surface",
  "objc2-metal 0.3.2",
  "objc2-quartz-core 0.3.2",
- "once_cell",
  "ordered-float",
- "parking_lot",
- "portable-atomic",
- "portable-atomic-util",
  "profiling",
  "range-alloc",
  "raw-window-handle",
  "raw-window-metal",
  "renderdoc-sys",
+ "scopeguard",
+ "serde_json",
  "smallvec",
  "static_assertions",
  "thiserror 2.0.21",
  "wasm-bindgen",
  "wayland-sys",
  "web-sys",
- "wgpu-naga-bridge",
+ "wgpu-sync",
  "wgpu-types",
  "windows",
  "windows-core",
  "windows-result",
+]
+
+[[package]]
+name = "cranpose-wgpu-naga-bridge"
+version = "31.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b543edf1953cad932e4aaab7836616c755ac4dc9408f3727db5335ed26555f9f"
+dependencies = [
+ "cranpose-naga",
+ "wgpu-types",
 ]
 
 [[package]]
@@ -1698,7 +1770,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1bf3c259d255ca70051b30e2e95b5446cdb8949ac4cd22c0d7fd634d89f568e2"
 dependencies = [
  "log",
- "regex",
 ]
 
 [[package]]
@@ -1848,12 +1919,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "fs_extra"
-version = "1.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "42703706b716c37f96a77aea830392ad231f44c9e9a67872fa5548707e11b11c"
-
-[[package]]
 name = "futures-channel"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1934,7 +1999,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1bd49230192a3797a9a4d6abe9b3eed6f7fa4c8a8a4947977c6f80025f92cbd8"
 dependencies = [
  "rustix",
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
@@ -2439,32 +2504,31 @@ dependencies = [
 
 [[package]]
 name = "jni"
-version = "0.22.4"
+version = "0.22.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5efd9a482cf3a427f00d6b35f14332adc7902ce91efb778580e180ff90fa3498"
+checksum = "4248e6ad2d64f22d2571c2797765524dd5b54edb4fa77179bdee2130d85baf34"
 dependencies = [
+ "android_system_properties",
  "cfg-if",
- "combine",
  "jni-macros",
  "jni-sys 0.4.1",
  "log",
  "simd_cesu8",
  "thiserror 2.0.21",
- "walkdir",
- "windows-link",
+ "windows-link 0.100.0",
 ]
 
 [[package]]
 name = "jni-macros"
-version = "0.22.4"
+version = "0.22.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a00109accc170f0bdb141fed3e393c565b6f5e072365c3bd58f5b062591560a3"
+checksum = "672258ce91341391d5c8d2cea722d54890592df5f63c388d8316d01814fb38f9"
 dependencies = [
  "proc-macro2",
  "quote",
  "rustc_version",
  "simd_cesu8",
- "syn 2.0.119",
+ "syn 3.0.9",
 ]
 
 [[package]]
@@ -2568,7 +2632,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55"
 dependencies = [
  "cfg-if",
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
@@ -2630,9 +2694,9 @@ checksum = "4050469837a6ff301cd14c1f8f24f88549e6d548f24f64e2148eb0f72cebc51f"
 
 [[package]]
 name = "mach-dxcompiler-rs"
-version = "0.1.6+2026.09.16-48d5a66.1"
+version = "0.1.8+2026.10.26-141dd7f.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "699d5b85d279d172f6ea742c6c47342fdd7c388872cea2e137e2c6721ef2e6d6"
+checksum = "0f6996b121553386b3e8746283f6d3b0032ee892c66237ec0bb445863cc77917"
 dependencies = [
  "lhash",
 ]
@@ -2642,6 +2706,28 @@ name = "mach2"
 version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b"
+
+[[package]]
+name = "mach2"
+version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "173eb56ebc9c6be115dcacdefc557bd5f7d3692ea44e98dcfc0bd257c6292ab9"
+
+[[package]]
+name = "macro_rules_attribute"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b3ae8f6d608c795738406608304d30a2dfbdc8e58e44f7ba43236da5208ded3c"
+dependencies = [
+ "macro_rules_attribute-proc_macro",
+ "pastey",
+]
+
+[[package]]
+name = "macro_rules_attribute-proc_macro"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fc04a4c58212d57930a24bf47d3fa87485264a3a054e9c10e042eb373573ad3c"
 
 [[package]]
 name = "memchr"
@@ -2709,41 +2795,15 @@ dependencies = [
 ]
 
 [[package]]
-name = "naga"
-version = "30.0.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd0dd362bf26c0ffdd143df6da66a25d287e196eff482f117771010b207ad163"
-dependencies = [
- "arrayvec",
- "bit-set",
- "bitflags 2.13.2",
- "cfg-if",
- "cfg_aliases",
- "codespan-reporting",
- "half",
- "hashbrown 0.17.1",
- "indexmap",
- "libm",
- "log",
- "naga-types",
- "num-traits",
- "once_cell",
- "rustc-hash 1.1.0",
- "spirv",
- "thiserror 2.0.21",
- "unicode-ident",
-]
-
-[[package]]
 name = "naga-types"
-version = "30.0.1"
+version = "31.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "590afbf58a6f4f62873cd5cff4468061844bafa1cdf399cc954537c22d768d49"
+checksum = "2428c828d90a9e4a88a0ad1a1e963136a5ae7e852c3bd9c120d6e0cdafa80cc3"
 dependencies = [
+ "bytemuck",
  "hashbrown 0.17.1",
  "indexmap",
  "rustc-hash 1.1.0",
- "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -3366,8 +3426,14 @@ dependencies = [
  "libc",
  "redox_syscall 0.5.18",
  "smallvec",
- "windows-link",
+ "windows-link 0.2.1",
 ]
+
+[[package]]
+name = "pastey"
+version = "0.2.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7a28d003a040eac4d70a6c40185593e79451f27a6e870dcdfb90b53fa7b2083b"
 
 [[package]]
 name = "percent-encoding"
@@ -4013,15 +4079,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
-name = "same-file"
-version = "1.0.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502"
-dependencies = [
- "winapi-util",
-]
-
-[[package]]
 name = "schannel"
 version = "0.1.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4116,9 +4173,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -4140,9 +4197,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures",
@@ -4194,6 +4251,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256"
 
 [[package]]
+name = "skrifa"
+version = "0.50.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e85ba678a6023a063d0a78c8770f1c166674ef46af13523d05eff67430f79dfe"
+dependencies = [
+ "bytemuck",
+ "once_cell",
+ "read-fonts",
+ "smallvec",
+ "yoke",
+]
+
+[[package]]
 name = "slab"
 version = "0.4.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4210,9 +4280,9 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.16.5"
+version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46"
+checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
 
 [[package]]
 name = "smithay-client-toolkit"
@@ -4741,16 +4811,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 
 [[package]]
-name = "walkdir"
-version = "2.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b"
-dependencies = [
- "same-file",
- "winapi-util",
-]
-
-[[package]]
 name = "want"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4988,9 +5048,9 @@ dependencies = [
 
 [[package]]
 name = "webbrowser"
-version = "1.2.7"
+version = "1.2.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "73e91ccd4698f2647d6137e8eb17a3f1dcfd63810be9029fb2398f507279b95b"
+checksum = "13b31216ad837f3f4062538be333d8431d37c11832ef86924a3d0ad50defdc2f"
 dependencies = [
  "jni",
  "log",
@@ -5012,25 +5072,30 @@ dependencies = [
 ]
 
 [[package]]
-name = "wgpu-naga-bridge"
-version = "30.0.1"
+name = "wgpu-sync"
+version = "31.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d2f62e73117bb7a62bfd9c5a5841438a823f6566c6442a808ee269d2d055c081"
+checksum = "3d69b34b28350a5c6690d7023ebf72be32c9d1abed381045a0b6bdc067f20ba8"
 dependencies = [
- "naga",
- "wgpu-types",
+ "cfg-if",
+ "lock_api",
+ "once_cell",
+ "parking_lot",
+ "portable-atomic",
+ "portable-atomic-util",
 ]
 
 [[package]]
 name = "wgpu-types"
-version = "30.0.1"
+version = "31.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "99dad6f1fbdbbdb4c278a6508b059d44688f5cebddf78d005a46a31340269286"
+checksum = "0862eb6089dfbf04cf0a669346e700bd80299dba6c523c648b0d3fa57b155878"
 dependencies = [
  "bitflags 2.13.2",
  "bytemuck",
  "js-sys",
  "log",
+ "macro_rules_attribute",
  "naga-types",
  "raw-window-handle",
  "static_assertions",
@@ -5075,7 +5140,7 @@ checksum = "b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb"
 dependencies = [
  "windows-implement",
  "windows-interface",
- "windows-link",
+ "windows-link 0.2.1",
  "windows-result",
  "windows-strings",
 ]
@@ -5087,7 +5152,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb"
 dependencies = [
  "windows-core",
- "windows-link",
+ "windows-link 0.2.1",
  "windows-threading",
 ]
 
@@ -5120,13 +5185,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
 
 [[package]]
+name = "windows-link"
+version = "0.100.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9b39de7c7fe78858b0144c50c3fc000bab3be17d5e9b85b1053871693c7f7415"
+
+[[package]]
+name = "windows-link"
+version = "0.101.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
+
+[[package]]
 name = "windows-numerics"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26"
 dependencies = [
  "windows-core",
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
@@ -5135,7 +5212,7 @@ version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5"
 dependencies = [
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
@@ -5144,7 +5221,7 @@ version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091"
 dependencies = [
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
@@ -5162,7 +5239,16 @@ version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 dependencies = [
- "windows-link",
+ "windows-link 0.2.1",
+]
+
+[[package]]
+name = "windows-sys"
+version = "0.101.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
+dependencies = [
+ "windows-link 0.101.0",
 ]
 
 [[package]]
@@ -5187,7 +5273,7 @@ version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37"
 dependencies = [
- "windows-link",
+ "windows-link 0.2.1",
 ]
 
 [[package]]
