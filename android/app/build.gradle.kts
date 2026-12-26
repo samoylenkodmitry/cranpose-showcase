@@ -32,8 +32,8 @@ android {
         applicationId = "com.cranpose.showcase"
         minSdk = 26
         targetSdk = 36
-        versionCode = 136
-        versionName = "0.1.36"
+        versionCode = 137
+        versionName = "0.1.37"
     }
 
     buildTypes {

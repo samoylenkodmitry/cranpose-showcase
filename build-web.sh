@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds the web page into dist/ with cranpose-build 0.5.0 or later. It opens the
+# Builds the web page into dist/ with cranpose-build 0.6.0 or later. It opens the
 # page in headless Chrome and records what the first screen runs and draws with.
 # The page then builds those pipelines while its module loads, and the module
 # keeps the code that the first screen skips apart. Without Chrome the page is the
@@ -7,7 +7,7 @@
 set -euo pipefail
 
 if ! command -v cranpose-build >/dev/null 2>&1; then
-  echo "cranpose-build 0.5.0 or later is required: https://github.com/samoylenkodmitry/cranpose-build/releases" >&2
+  echo "cranpose-build 0.6.0 or later is required: https://github.com/samoylenkodmitry/cranpose-build/releases" >&2
   exit 1
 fi
 
