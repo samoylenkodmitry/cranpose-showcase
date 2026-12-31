@@ -144,6 +144,8 @@ wasm-bindgen-futures = "0.4.79"
 [profile.release]
 lto = true
 codegen-units = 1
+strip = true
+panic = "abort"
 
 [profile.release-small]
 inherits = "release"
