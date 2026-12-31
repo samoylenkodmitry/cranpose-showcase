@@ -39,8 +39,8 @@ android {
         targetSdk = 36
         // Play numbers every build of one application id in one sequence,
         // so the watch build adds a million to the phone's version code.
-        versionCode = 1_000_138
-        versionName = "0.1.38"
+        versionCode = 1_000_139
+        versionName = "0.1.39"
     }
 
     // The phone app's launcher icon.
