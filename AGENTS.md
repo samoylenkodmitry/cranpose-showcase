@@ -17,6 +17,15 @@ before adding a screen or a piece of UI with logic of its own.
   composing them inside `ProvideViewModelStore` with a store seeded with
   view models built from fakes (`tests/body_card.rs`).
 
+## Services
+
+Before adding a dependency or writing a platform integration, look up the task in
+[Services and patterns](https://github.com/samoylenkodmitry/Cranpose/blob/main/docs/services.md).
+It covers files, video, sound, the camera, notifications, location, purchases and
+more, by task. Check the app's pinned Cranpose version and its enabled Cargo
+features. Follow the linked example for state and lifecycle. If a custom
+implementation is needed, explain the missing capability or the limit of the target.
+
 ## Watch app and targets
 
 - `src/watch` is the watch app for Wear OS and Apple Watch. The Apple Watch
