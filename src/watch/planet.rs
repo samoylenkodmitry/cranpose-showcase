@@ -52,15 +52,13 @@ fn draw_body(scope: &mut dyn DrawScope, body: &CelestialBody, halo: bool) {
     if halo {
         let reach = radius * HALO_REACH;
         let glow = rgb(body.glow_color);
-        // A gradient's centre is measured from the corner of the shape it
-        // fills, here the square around the circle.
         scope.draw_circle(
             Brush::radial_gradient_stops(
                 vec![
                     (radius / reach, glow.with_alpha(0.45)),
                     (1.0, glow.with_alpha(0.0)),
                 ],
-                Point::new(reach, reach),
+                centre,
                 reach,
                 TileMode::Clamp,
             ),
@@ -74,7 +72,7 @@ fn draw_body(scope: &mut dyn DrawScope, body: &CelestialBody, halo: bool) {
 
     // The sphere, lit from the upper left. A star shines by itself, so it has
     // no dark side.
-    let light = Point::new(radius * 0.62, radius * 0.55);
+    let light = Point::new(centre.x - radius * 0.38, centre.y - radius * 0.45);
     scope.draw_circle(
         Brush::radial_gradient(
             vec![rgb(body.top_color), rgb(body.bottom_color)],
@@ -171,16 +169,17 @@ fn draw_stars(scope: &mut dyn DrawScope) {
     }
     // A wash of the accent colour from the top, as the phone app's sky has.
     let reach = size.width * 0.75;
+    let centre = Point::new(size.width / 2.0, -size.height * 0.15);
     scope.draw_circle(
         Brush::radial_gradient(
             vec![
                 Color::from_rgba_u8(110, 90, 220, 70),
                 Color::from_rgba_u8(110, 90, 220, 0),
             ],
-            Point::new(reach, reach),
+            centre,
             reach,
         ),
-        Point::new(size.width / 2.0, -size.height * 0.15),
+        centre,
         reach,
     );
 }
